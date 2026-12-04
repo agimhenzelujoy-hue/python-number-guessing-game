@@ -37,5 +37,4 @@ Enter your guess: 63
 * `random` module
 * `while` loops and `if/else` statements
 * `try/except` input validation
-Use code with caution.
-Would you like me to write the matching Python code for this short README so you have a complete project ready to upload?
+
