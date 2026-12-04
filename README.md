@@ -1,5 +1,3 @@
-Here is a short, clean version of the README.md file ready to copy and paste into your GitHub repository.
-markdown
 ## Number Guessing Game
 
 A simple command-line game built with Python where you try to guess a secret random number within a limited number of tries.
